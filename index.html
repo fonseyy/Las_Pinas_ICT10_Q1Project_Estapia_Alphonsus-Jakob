@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kopiko ni Kob</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+
+    body{
+        background:#6A8ABA;}
+
+    header{
+        background:#007bff;
+        padding:15px 10%;
+        color:white;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;}
+
+    .logo{
+        font-weight:600;
+        font-size:20px;}
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:0 10px;
+        font-weight:500;
+        transition:.3s;}
+
+    nav a:hover,nav a.active{
+        background:white;
+        color:#007bff;
+        padding:8px 14px;
+        border-radius:6px;}
+
+    .hero{
+        text-align:center;
+        background:linear-gradient(135deg,#007bff,#0099ff);
+        color:white;
+        margin:30px 10%;
+        padding:40px;
+        border-radius:15px;
+        box-shadow:0 4px 15px rgba(0,0,0,.1);}
+
+    .hero h1{
+        font-size:36px;
+        margin-bottom:8px;}
+
+    .menu{
+        width:80%;
+        margin:0 auto;
+        background:white;
+        border-radius:10px;
+        box-shadow:0 2px 8px rgba(0,0,0,.1);
+        overflow:hidden;}
+
+    .menu-header{
+        background:#007bff;
+        color:white;
+        text-align:center;
+        padding:12px;
+        font-weight:600;}
+
+    table{
+        width:100%;
+        border-collapse:collapse;}
+    th,td{
+        padding:14px;
+        border-bottom:1px solid #eee;
+        text-align:left;}
+
+    th{
+        background:#f7f9ff;}
+
+    td:last-child{
+        text-align:right;
+        font-weight:500;}
+
+    .order-btn{
+        display:block;
+        width:fit-content;
+        margin:30px auto;
+        padding:12px 30px;
+        background:#007bff;
+        color:white;
+        border:none;
+        border-radius:25px;
+        font-size:16px;
+        font-weight:600;
+        cursor:pointer;
+        box-shadow:0 4px 10px rgba(0,123,255,.3);
+        transition:.3s;
+        text-decoration:none;}
+
+    .order-btn:hover{
+        background:#005fcc;}
+
+    footer{
+        text-align:center;
+        padding:20px;
+        font-size:15px;
+        color:#555;
+        background:#6A8ABA;
+        border-top:1px solid #6A8ABA;
+        margin-top:30px;}
+
+    .footer-tag{
+        background:#007bff;
+        color:white;
+        padding:6px 15px;
+        border-radius:15px;
+        display:inline-block;
+        margin-top:10px;
+        font-size:13px;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">☕ Kopiko ni Kob</div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="ordering_form.html">Order Now</a>
+      <a href="contact_us.html" class="active">Contact Us</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>🍴 Kopiko ni Kob</h1>
+    <p>Owner: Jakob Estapia</p>
+    <p>Since 2025</p>
+  </section>
+
+  <section class="menu">
+    <div class="menu-header">Menu Pricelist</div>
+    <table>
+      <tr><th>Product Name</th><th>Price (₱)</th></tr>
+      <tr><td>Carbonara</td><td>₱140.00</td></tr>
+      <tr><td>Garlic Bread</td><td>₱50.00</td></tr>
+      <tr><td>Truffle Pasta</td><td>₱150.00</td></tr>
+      <tr><td>Iced Tea</td><td>₱30.00</td></tr>
+      <tr><td>Matcha Latte</td><td>₱20.00</td></tr>
+    </table>
+  </section>
+
+  <a href="ordering_form.html" class="order-btn">🛒 Order Now</a>
+
+  <footer>
+    <p>Open: 11:00 AM - 10:00 PM</p>
+    <div class="footer-tag">Dine-in & Takeout Available</div>
+  </footer>
+</body>
+</html>

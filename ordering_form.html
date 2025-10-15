@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kopiko ni Kob | Order</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+    body{
+      background:#6A8ABA;}
+
+    header{
+      background:#007bff;
+      padding:15px 10%;
+      color:white;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;}
+
+    .logo{
+      font-weight:600;
+      font-size:20px;}
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 10px;
+      font-weight:500;
+      transition:.3s;}
+
+    nav a:hover,nav a.active{
+      background:white;
+      color:#007bff;
+      padding:8px 14px;
+      border-radius:6px;}
+
+    .container{
+      width:85%;
+      margin:30px auto;
+      background:white;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,.1);
+      padding:20px;}
+
+    h2{
+      text-align:center;
+      margin-bottom:20px;
+      color:#007bff;}
+    
+    .content{
+      display:flex;
+      gap:40px;
+      justify-content:space-between;
+      flex-wrap:wrap;}
+
+    .menu,.details{
+      flex:1;
+      min-width:280px;}
+
+    .menu h3,.details h3{
+      color:#007bff;
+      margin-bottom:10px;}
+
+    .menu-item{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      margin-bottom:12px;}
+
+    .menu-item img{
+      width:50px;
+      height:50px;
+      border-radius:8px;
+      object-fit:cover;}
+
+    .menu-item label{
+      cursor:pointer;}
+
+    input[type="text"]{
+      width:100%;
+      padding:10px;
+      margin:5px 0 10px;
+      border:1px solid #ccc;
+      border-radius:6px;}
+
+    .btn{
+      display:block;
+      width:fit-content;
+      margin:20px auto;
+      padding:12px 30px;
+      background:#007bff;
+      color:white;
+      border:none;
+      border-radius:25px;
+      font-size:16px;
+      font-weight:600;
+      cursor:pointer;
+      box-shadow:0 4px 10px rgba(0,123,255,.3);
+      transition:.3s;}
+
+    .btn:hover{
+      background:#005fcc;}
+  
+    .summary{
+      width:85%;
+      margin:20px auto;
+      background:white;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,.1);
+      padding:20px;}
+
+    .summary h3{
+      color:#007bff;
+      margin-bottom:10px;}
+
+    .back{
+      display:block;
+      width:fit-content;
+      margin:20px auto;
+      padding:10px 20px;
+      background:orange;
+      color:white;
+      text-decoration:none;
+      border-radius:20px;
+      font-weight:600;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">☕ Kopiko ni Kob</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="ordering_form.html" class="active">Order Now</a>
+      <a href="contact_us.html" class="active">Contact Us</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Food Ordering System</h2>
+    <div class="content">
+      <!-- MENU -->
+      <div class="menu">
+        <h3>Menu:</h3>
+        <div class="menu-item">
+          <input type="checkbox" class="item" data-name="Carbonara" data-price="79.99" id="item1">
+          <label for="item1">
+            <img src="https://i.pinimg.com/1200x/0d/7f/83/0d7f831ad3e7a6ee3b65927f72783cb4.jpg" alt="">
+            Carbonara — <b>₱140.00</b>
+          </label>
+        </div>
+        <div class="menu-item">
+          <input type="checkbox" class="item" data-name="Garlic Bread" data-price="50.00" id="item2">
+          <label for="item2">
+            <img src="https://i.pinimg.com/1200x/f0/84/cc/f084ccd588f606ecdf993019897c2523.jpg" alt="">
+            Garlic Bread — <b>₱50.00</b>
+          </label>
+        </div>
+        <div class="menu-item">
+          <input type="checkbox" class="item" data-name="Caesar Salad" data-price="150.00" id="item3">
+          <label for="item3">
+            <img src="https://i.pinimg.com/1200x/5b/14/d6/5b14d610c17076d5df0ad9dfbc02b486.jpg" alt="">
+            Truffle Pasta — <b>₱150.00</b>
+          </label>
+        </div>
+        <div class="menu-item">
+          <input type="checkbox" class="item" data-name="Iced Tea" data-price="30.00" id="item4">
+          <label for="item4">
+            <img src="https://i.pinimg.com/1200x/26/ca/6d/26ca6deba564f3d7256c6a563a5c5ef4.jpg" alt="">
+            Iced Tea — <b>₱30.00</b>
+          </label>
+        </div>
+        <div class="menu-item">
+          <input type="checkbox" class="item" data-name="Sparkling Water" data-price="20.00" id="item5">
+          <label for="item5">
+            <img src="https://i.pinimg.com/1200x/4b/27/f9/4b27f9856191d5d6dd1fca9861e58127.jpg" alt="">
+            Matcha Latte — <b>₱120.00</b>
+          </label>
+        </div>
+      </div>
+
+      <!-- CUSTOMER DETAILS -->
+      <div class="details">
+        <h3>Customer Details:</h3>
+        <label>Customer Name</label>
+        <input type="text" id="custName" placeholder="Enter your name">
+        <label>Address</label>
+        <input type="text" id="custAddress" placeholder="Enter your address">
+        <label>Contact Number</label>
+        <input type="text" id="custNumber" placeholder="Enter contact number">
+      </div>
+    </div>
+    <button class="btn" id="createOrder">Create Order</button>
+  </div>
+
+  <!-- ORDER SUMMARY -->
+  <div class="summary" id="orderSummary" style="display:none;">
+    <h3>Order Summary:</h3>
+    <p id="summaryName"></p>
+    <p id="summaryAddress"></p>
+    <p id="summaryContact"></p>
+    <p id="summaryItems"></p>
+    <p><b id="summaryTotal"></b></p>
+  </div>
+
+  <a href="index.html" class="back">⬅ Back to Home</a>
+
+  <script>
+    const checkboxes = document.querySelectorAll('.item');
+    const createOrderBtn = document.getElementById('createOrder');
+    const summary = document.getElementById('orderSummary');
+
+    createOrderBtn.addEventListener('click', () => {
+      const name = document.getElementById('custName').value || "N/A";
+      const address = document.getElementById('custAddress').value || "N/A";
+      const contact = document.getElementById('custNumber').value || "N/A";
+      
+      let total = 0;
+      let items = [];
+
+      checkboxes.forEach(item => {
+        if(item.checked){
+          items.push(`${item.dataset.name} (₱${item.dataset.price})`);
+          total += parseFloat(item.dataset.price);
+        }
+      });
+
+      // Update summary
+      document.getElementById('summaryName').textContent = `Customer: ${name}`;
+      document.getElementById('summaryAddress').textContent = `Address: ${address}`;
+      document.getElementById('summaryContact').textContent = `Contact: ${contact}`;
+      document.getElementById('summaryItems').innerHTML = `Items Ordered: <br>• ${items.join('<br>• ')}`;
+      document.getElementById('summaryTotal').textContent = `Total: ₱${total.toFixed(2)}`;
+
+      summary.style.display = "block";
+    });
+  </script>
+</body>
+</html>
